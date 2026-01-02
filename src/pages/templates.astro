@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../layouts/BaseLayout/BaseLayout.astro';
+import TemplateGallery from '../components/TemplateGallery';
+---
+
+<BaseLayout>
+  <div id="template-gallery-container">
+    <TemplateGallery client:only="react" />
+  </div>
+</BaseLayout>

@@ -1,0 +1,22 @@
+{
+  "name": "Feature Showcase",
+  "device": "google-pixel-6",
+  "orientation": "portrait",
+  "background": "#f0f0f0",
+  "textLayers": [
+    {
+      "id": "headline",
+      "text": "Showcase a Key Feature",
+      "font": "Roboto",
+      "size": 42,
+      "color": "#333333",
+      "weight": "bold",
+      "alignment": "left",
+      "lineHeight": 1.3,
+      "position": {
+        "x": 30,
+        "y": 80
+      }
+    }
+  ]
+}

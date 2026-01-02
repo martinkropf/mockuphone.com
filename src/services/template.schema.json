@@ -1,0 +1,46 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Screenshot Template",
+  "description": "A schema for defining screenshot templates.",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "device": {
+      "type": "string"
+    },
+    "orientation": {
+      "enum": ["portrait", "landscape"]
+    },
+    "background": {
+      "type": "string"
+    },
+    "textLayers": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": { "type": "string" },
+          "text": { "type": "string" },
+          "font": { "type": "string" },
+          "size": { "type": "number" },
+          "color": { "type": "string" },
+          "weight": { "type": "string" },
+          "alignment": { "enum": ["left", "center", "right"] },
+          "lineHeight": { "type": "number" },
+          "position": {
+            "type": "object",
+            "properties": {
+              "x": { "type": "number" },
+              "y": { "type": "number" }
+            },
+            "required": ["x", "y"]
+          }
+        },
+        "required": ["id", "text", "font", "size", "color", "weight", "alignment", "lineHeight", "position"]
+      }
+    }
+  },
+  "required": ["name", "device", "orientation", "background", "textLayers"]
+}
