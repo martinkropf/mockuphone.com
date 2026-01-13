@@ -1,0 +1,13 @@
+
+> mockuphonehtml@0.0.1 dev
+> astro dev
+
+01:01:26 PM [astro] Invalid file extension for Pages: .css
+  🚀  astro  v2.8.3 started in 364ms
+
+  ┃ Local    http://localhost:3000/
+  ┃ Network  use --host to expose
+
+01:01:26 PM [astro] update /server.log
+[2K[1G[1A01:01:26 PM [astro] update /server.log (x2)
+[2K[1G[1A01:01:27 PM [astro] update /server.log (x3)

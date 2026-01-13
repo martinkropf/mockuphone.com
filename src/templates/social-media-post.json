@@ -1,0 +1,22 @@
+{
+  "name": "Social Media Post",
+  "device": "samsung-galaxy-s22",
+  "orientation": "portrait",
+  "background": "#e0e0e0",
+  "textLayers": [
+    {
+      "id": "promo-text",
+      "text": "Get it now on the Play Store!",
+      "font": "Lato",
+      "size": 36,
+      "color": "#222222",
+      "weight": "bold",
+      "alignment": "center",
+      "lineHeight": 1.5,
+      "position": {
+        "x": 50,
+        "y": 600
+      }
+    }
+  ]
+}

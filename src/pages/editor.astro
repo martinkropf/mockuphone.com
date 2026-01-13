@@ -1,0 +1,10 @@
+---
+import BaseLayout from '../layouts/BaseLayout/BaseLayout.astro';
+import Editor from '../components/Editor';
+---
+
+<BaseLayout>
+  <div id="editor-container">
+    <Editor client:only="react" />
+  </div>
+</BaseLayout>

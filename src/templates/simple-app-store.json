@@ -1,0 +1,36 @@
+{
+  "name": "Simple App Store",
+  "device": "iphone-15",
+  "orientation": "portrait",
+  "background": "#ffffff",
+  "textLayers": [
+    {
+      "id": "headline",
+      "text": "Your App's Headline",
+      "font": "Helvetica",
+      "size": 48,
+      "color": "#000000",
+      "weight": "bold",
+      "alignment": "center",
+      "lineHeight": 1.2,
+      "position": {
+        "x": 50,
+        "y": 100
+      }
+    },
+    {
+      "id": "subtitle",
+      "text": "A compelling subtitle about your app.",
+      "font": "Helvetica",
+      "size": 24,
+      "color": "#333333",
+      "weight": "normal",
+      "alignment": "center",
+      "lineHeight": 1.4,
+      "position": {
+        "x": 50,
+        "y": 200
+      }
+    }
+  ]
+}
